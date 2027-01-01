@@ -1,0 +1,22 @@
+{
+  "name": "vibe2prod",
+  "description": "Audit any app against the 86-step Vibe2Prod guide (13 stages from project setup to after launch) and work through each stage in dependency order, with diffs and a yes before big changes. Includes pre-launch load, mobile speed and git secrets tests, and an anti-cloning stage.",
+  "version": "1.3.0",
+  "author": {
+    "name": "Vedant"
+  },
+  "license": "MIT",
+  "keywords": [
+    "production",
+    "security",
+    "performance",
+    "reliability",
+    "scalability",
+    "checklist",
+    "audit",
+    "launch",
+    "lighthouse",
+    "gitleaks",
+    "anti-cloning"
+  ]
+}

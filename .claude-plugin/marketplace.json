@@ -1,0 +1,15 @@
+{
+  "name": "vibe2prod-tools",
+  "owner": {
+    "name": "Vedant"
+  },
+  "description": "Local marketplace for the Vibe2Prod plugin.",
+  "plugins": [
+    {
+      "name": "vibe2prod",
+      "source": "./plugins/vibe2prod",
+      "description": "Audit any repo against the 86-step Vibe2Prod guide and work through its 13 stages safely, with pre-launch load, speed and secrets tests.",
+      "version": "1.3.0"
+    }
+  ]
+}
